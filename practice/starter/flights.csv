@@ -1,0 +1,7 @@
+flight,time,battery_voltage,battery_current
+A,0,20,5
+A,18,20,5
+A,36,20,5
+B,0,20,0
+B,10,20,5
+B,30,20,5
